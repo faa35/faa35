@@ -23,7 +23,7 @@ I am currently a third-year Computer Science student at the Simon Fraser Univers
 </p> 
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=faa35&theme=github_light&layout=compact)
+
 
 ### If you wanna have a chat
 
